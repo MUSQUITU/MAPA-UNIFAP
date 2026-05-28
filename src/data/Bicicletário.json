@@ -1,0 +1,15 @@
+{
+"type": "FeatureCollection",
+"name": "Bicicletário",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "full_id": "n10067282560", "osm_id": "10067282560", "osm_type": "node", "amenity": "bicycle_parking", "name": "1º Bicicletário da Biblioteca Central da Unifap", "fee": "no", "covered": "yes", "capacity": "10", "bicycle_parking": "rack", "access": "yes" }, "geometry": { "type": "Point", "coordinates": [ -51.0849147, -0.0072367 ] } },
+{ "type": "Feature", "properties": { "full_id": "n10067282561", "osm_id": "10067282561", "osm_type": "node", "amenity": "bicycle_parking", "name": "2º Bicicletário da Biblioteca Central da Unifap", "fee": "no", "covered": "no", "capacity": "10", "bicycle_parking": "rack", "access": "yes" }, "geometry": { "type": "Point", "coordinates": [ -51.0848068, -0.0071798 ] } },
+{ "type": "Feature", "properties": { "full_id": "n10067282562", "osm_id": "10067282562", "osm_type": "node", "amenity": "bicycle_parking", "name": "Bicicletário do Restaurante Universitário", "fee": null, "covered": "no", "capacity": "10", "bicycle_parking": "rack", "access": "yes" }, "geometry": { "type": "Point", "coordinates": [ -51.0835029, -0.0081717 ] } },
+{ "type": "Feature", "properties": { "full_id": "n10067282563", "osm_id": "10067282563", "osm_type": "node", "amenity": "bicycle_parking", "name": "Bicicletário do Auditório da UNIFAP", "fee": "no", "covered": null, "capacity": "10", "bicycle_parking": "rack", "access": "yes" }, "geometry": { "type": "Point", "coordinates": [ -51.0833848, -0.0070729 ] } },
+{ "type": "Feature", "properties": { "full_id": "n10067282564", "osm_id": "10067282564", "osm_type": "node", "amenity": "bicycle_parking", "name": "Bicicletário do DERCA", "fee": "no", "covered": "no", "capacity": "10", "bicycle_parking": "rack", "access": "yes" }, "geometry": { "type": "Point", "coordinates": [ -51.083882, -0.006045 ] } },
+{ "type": "Feature", "properties": { "full_id": "n10067282565", "osm_id": "10067282565", "osm_type": "node", "amenity": "bicycle_parking", "name": "Bicicletário do DEPSEC", "fee": "no", "covered": "no", "capacity": "10", "bicycle_parking": "rack", "access": "yes" }, "geometry": { "type": "Point", "coordinates": [ -51.0839419, -0.0057216 ] } },
+{ "type": "Feature", "properties": { "full_id": "n10067282566", "osm_id": "10067282566", "osm_type": "node", "amenity": "bicycle_parking", "name": "Bicicletário do DEPLA", "fee": "no", "covered": "yes", "capacity": "10", "bicycle_parking": "rack", "access": "yes" }, "geometry": { "type": "Point", "coordinates": [ -51.0838489, -0.0042379 ] } },
+{ "type": "Feature", "properties": { "full_id": "n10067282567", "osm_id": "10067282567", "osm_type": "node", "amenity": "bicycle_parking", "name": "Bicicletário do DCET", "fee": "no", "covered": "yes", "capacity": "10", "bicycle_parking": "rack", "access": "yes" }, "geometry": { "type": "Point", "coordinates": [ -51.0838745, -0.0028537 ] } }
+]
+}

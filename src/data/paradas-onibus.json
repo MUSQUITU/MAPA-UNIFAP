@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "paradas-onibus",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "full_id": "n9971462635", "osm_id": "9971462635", "osm_type": "node", "highway": "bus_stop", "crossing:markings": null, "traffic_calming": null, "crossing": null, "shelter": "yes", "public_transport": "platform", "bus": "yes", "noexit": null, "entrance": null, "barrier": null, "access": null, "traffic_signals": null, "name": "Parada de Ônibus JK 1" }, "geometry": { "type": "Point", "coordinates": [ -51.082253, -0.0066988 ] } },
+{ "type": "Feature", "properties": { "full_id": "n10204471369", "osm_id": "10204471369", "osm_type": "node", "highway": "bus_stop", "crossing:markings": null, "traffic_calming": null, "crossing": null, "shelter": "yes", "public_transport": "platform", "bus": "yes", "noexit": null, "entrance": null, "barrier": null, "access": null, "traffic_signals": null, "name": "Parada de Ônibus JK 2" }, "geometry": { "type": "Point", "coordinates": [ -51.0824581, -0.0062775 ] } },
+{ "type": "Feature", "properties": { "full_id": "n10226854211", "osm_id": "10226854211", "osm_type": "node", "highway": "bus_stop", "crossing:markings": null, "traffic_calming": null, "crossing": null, "shelter": null, "public_transport": "platform", "bus": "yes", "noexit": null, "entrance": null, "barrier": null, "access": null, "traffic_signals": null, "name": "Parada de Ônibus Casa Est" }, "geometry": { "type": "Point", "coordinates": [ -51.0876899, -0.0003118 ] } },
+{ "type": "Feature", "properties": { "full_id": "n10729010733", "osm_id": "10729010733", "osm_type": "node", "highway": "bus_stop", "crossing:markings": null, "traffic_calming": null, "crossing": null, "shelter": null, "public_transport": "platform", "bus": "yes", "noexit": null, "entrance": null, "barrier": null, "access": null, "traffic_signals": null, "name": "Parada de Ônibus C. Est 2" }, "geometry": { "type": "Point", "coordinates": [ -51.0876683, 0.0010531 ] } }
+]
+}
