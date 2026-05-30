@@ -1,9 +1,14 @@
 import { useMemo, useState } from "react"
 import Fuse from "fuse.js"
+import type { FuseResult } from "fuse.js"
 import * as turf from "@turf/turf"
-import type { MeuGeoJSON } from "../data/allData"
+import type { LocalProperties, MeuGeoJSON } from "../data/allData"
 import ClearButton from "./clearButton"
 
+import type {
+  Feature,
+  Geometry,
+} from "geojson"
 
 interface Props {
   data: MeuGeoJSON
@@ -13,12 +18,20 @@ interface Props {
   ) => void
 }
 
+type LocalFeature = Feature<
+  Geometry,
+  LocalProperties
+>
+
+
 export default function SearchBox({
   data,
   onSelect
 }: Props) {
   const [value, setValue] = useState("")
-  const [suggestions, setSuggestions] = useState<any[]>([])
+  const [suggestions, setSuggestions] = useState<
+  FuseResult<LocalFeature>[]
+  >([])
 
   const fuse = useMemo(() => {
     return new Fuse(data.features, {
@@ -45,7 +58,7 @@ export default function SearchBox({
     setSuggestions(results)
   }
   //* buscar resultado da busca pelo nome
-  function handleSelect(feature: any) {
+  function handleSelect(feature: LocalFeature) {
     const name = feature.properties.name
 
     //* pega centro da geometria
