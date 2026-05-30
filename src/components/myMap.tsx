@@ -21,12 +21,14 @@ const icon =  new Icon({
   iconAnchor: [12, 41]
 })
 
-const center: [number, number] = [-0.00406, -51.08518]
-
-
 
 export function MyMap({position, name}: Props) {
-  
+
+  const center: [number, number] = [-0.00406, -51.08518]
+
+  const isCenter =
+  position?.[0] === center[0] &&
+  position?.[1] === center[1]
 
   return (
   <MapContainer 
@@ -41,7 +43,7 @@ export function MyMap({position, name}: Props) {
       />
      
 
-      {position && (
+      {position && !isCenter &&(
         <Marker 
           position={position} 
           icon={icon}

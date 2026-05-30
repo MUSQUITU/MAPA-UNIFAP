@@ -105,10 +105,10 @@ export default function SearchBox({
       handleSearch();
     }
   }
-  //* Limpar tela
+  //* Limpar tela e volta para o centro do mapa
   const handleClear = () => {
     setValue('')
-    onSelect('',)
+    onSelect('',[-0.00406, -51.08518])
     setSuggestions([])
   }
 
