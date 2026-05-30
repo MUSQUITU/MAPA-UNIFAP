@@ -19,33 +19,48 @@ import type {
 } from 'geojson'
 
 export interface LocalProperties {
-  nome: string
+  name: string
 }
 
 export type LocalFeature = Feature<
   Geometry,
   LocalProperties
->
+> 
 
 export type MeuGeoJSON = FeatureCollection<
   Geometry,
   LocalProperties
 >
 
+//* Tipagem do GeoJson
+const estacionamentoData = estacionamento as MeuGeoJSON
+const cursosData = cursos as MeuGeoJSON
+const bicicletarioData = bicicletario as MeuGeoJSON
+const blocosNovosData = blocosNovos as MeuGeoJSON
+const labsData = labs as MeuGeoJSON
+const paradasOnibusData = paradasOnibus as MeuGeoJSON
+const pracasData = pracas as MeuGeoJSON
+const unifapAreaData = unifapArea as MeuGeoJSON
+const salasDeAulaData = salasDeAula as MeuGeoJSON
+const atendimentoPublicoData = atendimentoPublico as MeuGeoJSON
+const restauranteData = restaurante as MeuGeoJSON
+const prediosAdmData = prediosAdm as MeuGeoJSON
+const labsEOutrosData = labsEOutros as MeuGeoJSON
+
 const allFeatures: LocalFeature[] = [
-  ...estacionamento.features,
-  ...cursos.features,
-  ...bicicletario.features,
-  ...blocosNovos.features,
-  ...labs.features,
-  ...paradasOnibus.features,
-  ...pracas.features,
-  ...unifapArea.features,
-  ...salasDeAula.features,
-  ...atendimentoPublico.features,
-  ...restaurante.features,
-  ...prediosAdm.features,
-  ...labsEOutros.features,
+  ...estacionamentoData.features,
+  ...cursosData.features,
+  ...bicicletarioData.features,
+  ...blocosNovosData.features,
+  ...labsData.features,
+  ...paradasOnibusData.features,
+  ...pracasData.features,
+  ...unifapAreaData.features,
+  ...salasDeAulaData.features,
+  ...atendimentoPublicoData.features,
+  ...restauranteData.features,
+  ...prediosAdmData.features,
+  ...labsEOutrosData.features,
 ]
 
 export const allDataMap: MeuGeoJSON = {

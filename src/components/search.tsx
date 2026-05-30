@@ -8,12 +8,10 @@ import ClearButton from "./clearButton"
 interface Props {
   data: MeuGeoJSON
   onSelect: (
-    nome: string,
+    name: string,
     position: [number, number]
   ) => void
 }
-
-//* const INICIAL: [number, number] = [-0.00406, -51.08518] -0.006209596057558881, -51.08265652506305
 
 export default function SearchBox({
   data,
@@ -21,11 +19,6 @@ export default function SearchBox({
 }: Props) {
   const [value, setValue] = useState("")
   const [suggestions, setSuggestions] = useState<any[]>([])
-  
- // const [destination, setDestination] = useState<any[]>([])
-//  const [showRoute, setShowRoute] = useState(false)
- // const origin: [number, number] = [-0.006209596057558881, -51.08265652506305]
-
 
   const fuse = useMemo(() => {
     return new Fuse(data.features, {
@@ -33,8 +26,6 @@ export default function SearchBox({
       threshold: 0.3
     })
   }, [data])
-
-  
 
   //* busca pelas sugestões
   function handleChange(
@@ -55,7 +46,7 @@ export default function SearchBox({
   }
   //* buscar resultado da busca pelo nome
   function handleSelect(feature: any) {
-    const nome = feature.properties.name
+    const name = feature.properties.name
 
     //* pega centro da geometria
     const center = turf.center(feature)
@@ -67,11 +58,11 @@ export default function SearchBox({
       coords[0]
     ]
   
-    setValue(nome)
+    setValue(name)
 
     setSuggestions([])
 
-    onSelect(nome, latlng)
+    onSelect(name, latlng)
     
 
   }
